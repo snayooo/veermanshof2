@@ -1,0 +1,105 @@
+/* General */
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: #f9f9f9;
+    color: #fff;
+  }
+  
+  /* Hero Section */
+  .hero {
+    background: linear-gradient(135deg, #4a90e2, #6ab7ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+  
+  .hero-content {
+    max-width: 700px;
+    width: 100%;
+  }
+  
+  /* Headings */
+  h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+  }
+  
+  .disclaimer {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+  }
+  
+  /* Scam List */
+  .scam-list {
+    background-color: rgba(255,255,255,0.1);
+    padding: 1rem 2rem;
+    border-radius: 10px;
+    margin-bottom: 2rem;
+  }
+  
+  .scam-list h2 {
+    margin-bottom: 1rem;
+    font-weight: 600;
+  }
+  
+  .scam-list ul {
+    list-style: inside disc;
+    text-align: left;
+    padding-left: 0;
+  }
+  
+  .scam-list li {
+    margin-bottom: 0.5rem;
+  }
+  
+  /* Contact */
+  .contact {
+    font-size: 1rem;
+    margin-top: 1rem;
+  }
+  
+  .contact a {
+    color: #ffdd57;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  
+  .contact a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Responsive Adjustments */
+  @media (max-width: 768px) {
+    h1 {
+      font-size: 2.5rem;
+    }
+  
+    .disclaimer {
+      font-size: 1.1rem;
+    }
+  
+    .scam-list {
+      padding: 1rem 1rem;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    h1 {
+      font-size: 2rem;
+    }
+  
+    .disclaimer {
+      font-size: 1rem;
+    }
+  
+    .scam-list ul {
+      font-size: 0.9rem;
+    }
+  }
+  
